@@ -4,7 +4,7 @@ A record of one full pass over mochiko, kept so the pass does not have to be rep
 
 - **Question asked:** should more skills be added from mochiko into this repo?
 - **Answer:** add three values, change three existing items, add no new skills. Thirteen more items are held, and six questions are the user's to settle.
-- **Status:** the sweep itself changed nothing in `skills/`. Afterwards, on 2026-11-29, the user asked for items 1 to 6 to be drafted ("lets draft the six items"). They are written into `skills/values/SKILL.md`, `skills/verify/SKILL.md` and `AGENTS.md` and await the user's review. Items 7 to 19 and the six questions are untouched.
+- **Status:** the sweep itself changed nothing in `skills/`. Afterwards, on 2026-11-29, the user asked for items 1 to 6 to be drafted ("lets draft the six items"). They are written into `skills/values/SKILL.md`, `skills/verify/SKILL.md` and `AGENTS.md` and the user confirmed the draft the same day: items 1 and 2 firm, item 3 at the judgement level, item 2 with no attempt count. All six questions are answered below. Items 7 to 19 are untouched, apart from item 9.
 - **Version swept:** mochiko v0.124.0, commit `e8a6547` (2026-10-28), at `~/.claude/plugins/marketplaces/mochiko`, with `mochiko-cli` 0.4.0. Retired content came from the July 2026 snapshot at `~/repos/GitHub/mochiko-main`.
 - **Cost:** ten parallel readers plus the lead session, about four hours.
 
@@ -72,7 +72,7 @@ Answers the user gave on 2026-11-29 are marked. Unmarked questions are still ope
 3. Should "A second view" be firm? Mochiko never relaxed it; here it is default (files 04, 08, 09, 10). **Answered no:** the user wants it judgement based, and renamed the level itself from "default" to "judgement" across the repo.
 4. Should decisions that are not real choices be batched as named defaults? This pulls against brainstorm's "one decision at a time" (file 09). **Answered yes:** added to `skills/brainstorm/SKILL.md`. A decision gets its own turn only when it is a real choice or a wrong pick would be costly to undo.
 5. Should the project outline gain blanks for who works on the project and what is at stake in it? (files 02, 07) **Set aside by the user,** who will revisit the project outline later.
-6. For item 1: replies only, or documents too? Is the clipped "caveman" wording still wanted? It may come from an outside project (file 07).
+6. For item 1: replies only, or documents too? Is the clipped "caveman" wording still wanted? It may come from an outside project (file 07). **Answered:** replies, reports and documents; the clipped wording is not wanted.
 
 ### Stays behind
 
@@ -95,9 +95,9 @@ Answers the user gave on 2026-11-29 are marked. Unmarked questions are still ope
 
 These come from the user's own rulings and bear on how this repo is written.
 
-- "A floor is whatever holds the same at every stakes level": a test for firm (file 09).
-- "Examples harden into a menu": a caution for the "such as" lists in the skills here (file 09).
-- Check 3 names no standard of evidence. Mochiko's rule was to add an instruction "only if dogfooding shows a gate being rationalized" (file 10).
+- "A floor is whatever holds the same at every stakes level": a test for firm (file 09). Added to `AGENTS.md` on 2026-11-29.
+- "Examples harden into a menu": a caution for the "such as" lists in the skills here (file 09). Added to `AGENTS.md` on 2026-11-29; the existing lists were not reviewed.
+- Check 3 names no standard of evidence. Mochiko's rule was to add an instruction "only if dogfooding shows a gate being rationalized" (file 10). Added to `AGENTS.md` on 2026-11-29: check 3 now needs a real run or the user's preference.
 - "Written once, nowhere else" pulls against mochiko's "each skill readable on its own" (file 10).
 
 ## What was swept

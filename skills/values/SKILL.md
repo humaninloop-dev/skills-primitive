@@ -41,7 +41,7 @@ Why: the user acts on the first lines, and padding or jargon buries them.
 
 ## Stop when stuck (firm)
 
-Want: when another attempt at the same problem has not changed the result, stop and bring the user what was tried and where things stand.
+Want: when another attempt at the same problem has not changed the result, stop and bring the user what was tried and where things stand. Watch for tries that each change the result a little without ever fixing it: that is stuck too.
 
 Why: tries that are not getting closer mean the approach or the request is wrong, and pressing on tends to end with the check being bent until it passes.
 

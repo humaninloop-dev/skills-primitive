@@ -16,6 +16,8 @@ A primitive captures how the user likes to think about a problem and which dimen
 
 Every value and approach is marked firm or judgement. Firm means the model never relaxes it on its own judgement, and the user can always set it aside. Judgement means the model weighs it: it applies unless little is at stake, judged by the harm of being wrong and never by the size of the change, and the model says so when it relaxes one. Firmness is the only split. Do not add categories, labels or tags.
 
+To decide the level, ask whether the item should hold the same however little is at stake. If yes, it is firm. If it should bend when little is at stake, it is judgement.
+
 ## Adding or changing a primitive
 
 Leaving something out is the default. An item goes in only if it passes all four checks:
@@ -24,6 +26,8 @@ Leaving something out is the default. An item goes in only if it passes all four
 2. **No how:** it says what the user wants and why, and leaves the method to the model.
 3. **Needed:** the model would not do it unprompted, or it is the user's preference among reasonable options.
 4. **New:** it is not already written here. If it overlaps an existing item, improve that item instead of adding a second one.
+
+For check 3, say which it is: seen in a real run, or the user's preference. A guess that the model would not do it is not enough.
 
 Content from mochiko goes through these checks one item at a time. Never convert a whole mochiko skill into this format.
 
@@ -38,6 +42,8 @@ No CLI, no rule-delivery layer, no schemas, no YAML rule files. These are what m
 Skills sit flat at `skills/<name>/SKILL.md`. The frontmatter has `name` and `description`. The description is read in every session and the body loads only when the task matches, so the description has to say what the skill is and when to use it.
 
 An approach body is a few sentences under `Want:`, `Why:` and `Firmness:`. The values skill has one section per value, with the firmness in the heading. Use plain everyday wording and keep each skill at the size of the existing ones.
+
+Use examples sparingly, and mark them as examples. A model tends to read a list of examples as the full list.
 
 ## Commands
 
