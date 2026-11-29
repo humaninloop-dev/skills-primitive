@@ -1,0 +1,8 @@
+{
+  "name": "skills-primitive",
+  "version": "0.1.0",
+  "description": "Values and approaches that tell a model what the user wants and why, and leave the how to the model.",
+  "author": {
+    "name": "Deepesh Sharma"
+  }
+}
