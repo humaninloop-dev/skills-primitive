@@ -9,4 +9,4 @@ Want: build in thin slices that each work from end to end and can be shown worki
 
 Why: a slice that runs end to end exposes wrong assumptions early, while layers built one at a time prove nothing until the last one lands.
 
-Firmness: default.
+Firmness: judgement.

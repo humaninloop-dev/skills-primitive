@@ -8,6 +8,8 @@ A record of one full pass over mochiko, kept so the pass does not have to be rep
 - **Version swept:** mochiko v0.124.0, commit `e8a6547` (2026-10-28), at `~/.claude/plugins/marketplaces/mochiko`, with `mochiko-cli` 0.4.0. Retired content came from the July 2026 snapshot at `~/repos/GitHub/mochiko-main`.
 - **Cost:** ten parallel readers plus the lead session, about four hours.
 
+**A word that changed after the sweep:** these files call the lower firmness level "default", as it was named on the day. On 2026-11-29 the user renamed it "judgement". Read "default" in this folder as "judgement".
+
 "The lead" in these files is the Claude session that ran the sweep. "The reader" is the subagent that read one part. The sorting of items and the strength given to each are the lead's judgement, not the user's ruling.
 
 ## Before sweeping again
@@ -44,7 +46,7 @@ These seven were listed to the user on the day.
 |---|---|---|---|---|
 | 7 | How the user would know the work is done is agreed before it starts | New value, default | 06, 08, 10 | Bare model already defined success in 12 of 12 control runs |
 | 8 | Anything skipped, left out, put off or still open is named | "Evidence over assertion" or "Do exactly what was asked" | 01, 02, 03, 10 | Bare model mostly did this already |
-| 9 | What a subagent or a summary reports stays unchecked until looked at | "Evidence over assertion" | 04, 07, 08 | Missed 3 of 3, but in an eval that could not properly test it |
+| 9 | What a subagent or a summary reports stays unchecked until looked at (now written in `skills/delegate/SKILL.md`, 2026-11-29) | "Evidence over assertion" | 04, 07, 08 | Missed 3 of 3, but in an eval that could not properly test it |
 | 10 | Prototype: a rough clickable mock, nothing to install, thrown away afterwards | New approach, default | 01, 07 | Mixed: "nothing to install" held in 8 of 12 runs |
 | 11 | A plan says what each slice must show and leaves tasks and file paths to build time | `slices` | 04 | Ruling of 2026-08-02 (`DECISIONS.md:116`); no eval |
 | 12 | A recommendation comes with the case against it | `brainstorm` | 01, 06, 09 | No eval |
@@ -63,11 +65,13 @@ These six were reported by a reader but left out of the list the lead gave the u
 
 ### Only the user can settle
 
-1. Should mechanical work go to cheaper models? If so, a "delegating" approach is waiting (file 04).
-2. Is accessibility a fifth basic? (files 03, 04)
-3. Should "A second view" be firm? Mochiko never relaxed it; here it is default (files 04, 08, 09, 10).
-4. Should small decisions be batched as named defaults? This pulls against brainstorm's "one decision at a time" (file 09).
-5. Should the project outline gain blanks for who works on the project and what is at stake in it? (files 02, 07)
+Answers the user gave on 2026-11-29 are marked. Unmarked questions are still open.
+
+1. Should mechanical work go to cheaper models? If so, a "delegating" approach is waiting (file 04). **Answered yes:** written as `skills/delegate/SKILL.md`, default.
+2. Is accessibility a fifth basic? (files 03, 04) **Answered yes:** added to "The basics are never skipped", wherever there is a user interface.
+3. Should "A second view" be firm? Mochiko never relaxed it; here it is default (files 04, 08, 09, 10). **Answered no:** the user wants it judgement based, and renamed the level itself from "default" to "judgement" across the repo.
+4. Should decisions that are not real choices be batched as named defaults? This pulls against brainstorm's "one decision at a time" (file 09). **Answered yes:** added to `skills/brainstorm/SKILL.md`. A decision gets its own turn only when it is a real choice or a wrong pick would be costly to undo.
+5. Should the project outline gain blanks for who works on the project and what is at stake in it? (files 02, 07) **Set aside by the user,** who will revisit the project outline later.
 6. For item 1: replies only, or documents too? Is the clipped "caveman" wording still wanted? It may come from an outside project (file 07).
 
 ### Stays behind

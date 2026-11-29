@@ -9,4 +9,4 @@ Want: write each user story so that it stands on its own, can be tested on its o
 
 Why: a story that cannot be tested alone cannot be built or shown alone, and an assumption written as a requirement gets built as if the user had asked for it.
 
-Firmness: default.
+Firmness: judgement.

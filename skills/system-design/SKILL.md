@@ -9,4 +9,4 @@ Want: recover the current state of the system before changing it, and say how su
 
 Why: a design drawn on an assumed starting point fails when it meets the real one, and the decisions that are hardest to change cost the most when they are made late or by accident.
 
-Firmness: default.
+Firmness: judgement.

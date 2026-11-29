@@ -14,7 +14,7 @@ A primitive captures how the user likes to think about a problem and which dimen
 - **Approach:** how the user wants one activity approached. One skill per activity, each in its own `skills/<name>/SKILL.md`.
 - **Project:** what is true for one project and the model could not work out for itself. This repo holds only the empty outline, `project-outline.md`. Each project copies it into its own `CLAUDE.md` and fills it in. Values and approaches travel with the user; project content never lives here.
 
-Every value and approach is marked firm or default. Firm means the model never relaxes it on its own judgement, and the user can always set it aside. Default means it applies unless little is at stake, judged by the harm of being wrong and never by the size of the change, and the model says so when it relaxes one. Firmness is the only split. Do not add categories, labels or tags.
+Every value and approach is marked firm or judgement. Firm means the model never relaxes it on its own judgement, and the user can always set it aside. Judgement means the model weighs it: it applies unless little is at stake, judged by the harm of being wrong and never by the size of the change, and the model says so when it relaxes one. Firmness is the only split. Do not add categories, labels or tags.
 
 ## Adding or changing a primitive
 

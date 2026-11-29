@@ -9,4 +9,4 @@ Want: weigh a technology choice against real alternatives, never a single option
 
 Why: building what could have been adopted is the most expensive kind of unneeded code, and a decision with one option on the table was never weighed.
 
-Firmness: default.
+Firmness: judgement.
